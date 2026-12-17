@@ -1,18 +1,16 @@
 # Hilo de Voz
 
-Juego cooperativo de acertijos para Windows x64. Este repositorio distribuye las versiones del juego y sus actualizaciones.
+Juego cooperativo de acertijos para Windows x64, de 2 a 4 personas. Este repositorio distribuye las versiones del juego.
 
 ## Instalación
 
-1. Abre [Versiones publicadas](https://github.com/Cariot3s/hilo-de-voz-releases/releases).
-2. Descarga el archivo ZIP para Windows de la versión elegida y extrae su contenido.
-3. Mantén `HiloDeVoz.exe` y `supabase.public` en la misma carpeta. Abre el ejecutable para jugar.
-
-Si la lista está vacía, todavía no hay una versión disponible para descargar.
+1. Abre la [última versión](https://github.com/Cariot3s/hilo-de-voz-releases/releases/latest).
+2. Descarga **HiloDeVoz.zip** y extrae la carpeta donde quieras.
+3. Abre `HiloDeVoz.exe`. El lanzador descarga el juego y lo abre.
 
 ## Actualizaciones
 
-En el lanzador, abre **Configuración → Actualizar**. El juego comprueba la firma y la integridad del paquete antes de ofrecer su instalación. Los archivos `.pck` son paquetes de actualización para el lanzador.
+El lanzador busca novedades al abrirse y descarga solo los archivos que han cambiado. Comprueba la firma de cada versión antes de instalarla, puede reparar archivos dañados y volver a la versión anterior.
 
 ## Diagnósticos
 
